@@ -5,7 +5,7 @@ that first; this page only records what is different here.
 | | |
 | --- | --- |
 | Branches | `develop` (default), `main` |
-| Release branch form | ⚠️ **no `release-*` branches exist** — releases have been cut another way |
+| Release branch form | release-x.y.z |
 | Tag form | `v1.12.0`, RC `v1.13.0rc1` |
 | Latest release | v1.12.0 |
 | Version source of truth | `pyincore_viz/globals.py` → `PACKAGE_VERSION` |
